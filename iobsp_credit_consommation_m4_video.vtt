@@ -1,0 +1,615 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:03.170
+Bonjour à tous et bienvenue dans cette
+analyse consacrée aux fichiers de la Banque
+
+2
+00:00:03.180 --> 00:00:06.790
+de France. L’objectif aujourd’hui, c’est
+vraiment d’offrir aux intermédiaires
+
+3
+00:00:06.800 --> 00:00:11.230
+financiers une grille de lecture
+limpide, hyper structurée et directement
+
+4
+00:00:11.240 --> 00:00:14.850
+applicable pour maîtriser ces bases de
+données qui peuvent parfois sembler un peu
+
+5
+00:00:14.860 --> 00:00:19.090
+complexes. Alors au programme, 1
+les différents fichiers bancaires,
+
+6
+00:00:19.100 --> 00:00:24.050
+2 le FICP spécifique au crédit, 3
+le FCC pour les moyens de paiement,
+
+7
+00:00:24.180 --> 00:00:29.990
+4 FIBEN, le fichier des entreprises et
+enfin 5 la réforme de novembre 2026.
+
+8
+00:00:30.000 --> 00:00:34.270
+Première partie, les différents fichiers
+bancaires, une petite introduction.
+
+9
+00:00:34.320 --> 00:00:38.970
+On entend très souvent cette fameuse phrase
+« Je suis fiché à la Banque de France
+
+10
+00:00:38.980 --> 00:00:43.350
+». Mais en toute honnêteté, isolée de son
+contexte, elle ne veut absolument rien
+
+11
+00:00:43.360 --> 00:00:44.630
+dire. Pourquoi ?
+
+12
+00:00:44.640 --> 00:00:48.070
+Tout simplement parce que la Banque
+de France gère de multiples fichiers.
+
+13
+00:00:48.080 --> 00:00:51.770
+Ils sont bien distincts, ils ont des
+effets totalement différents et surtout ils
+
+14
+00:00:51.780 --> 00:00:54.690
+n’ont pas du tout la même vocation
+ni les mêmes durées de conservation.
+
+15
+00:00:54.900 --> 00:00:58.800
+Le véritable enjeu, c’est d’identifier
+avec une précision chirurgicale de quel
+
+16
+00:00:58.810 --> 00:00:59.910
+fichier on parle.
+
+17
+00:01:00.000 --> 00:01:04.150
+Et pour y voir clair, on va appliquer une
+grille d’analyse stricte et identique à
+
+18
+00:01:04.160 --> 00:01:05.030
+chaque fichier.
+
+19
+00:01:05.040 --> 00:01:08.350
+C’est simple, il suffit de se
+poser 4 questions incontournables.
+
+20
+00:01:08.460 --> 00:01:11.410
+Qui y figure ? Qui alimente l’information ?
+
+21
+00:01:11.420 --> 00:01:12.510
+Qui la consulte ?
+
+22
+00:01:12.520 --> 00:01:14.410
+Et enfin, pour combien de temps ?
+
+23
+00:01:14.420 --> 00:01:19.510
+Deuxième partie, le FICP centré sur les
+crédits, les incidents et les dettes.
+
+24
+00:01:19.680 --> 00:01:23.530
+Commençons par le FICP, le fichier
+national des incidents de remboursement des
+
+25
+00:01:23.540 --> 00:01:24.610
+crédits aux particuliers.
+
+26
+00:01:24.620 --> 00:01:27.910
+C’est clairement le fichier le
+plus consulté. Qui y trouve-t-on ?
+
+27
+00:01:27.920 --> 00:01:29.610
+Essentiellement deux catégories.
+
+28
+00:01:29.620 --> 00:01:33.150
+Les incidents de paiement bien caractérisés
+sur un crédit et les situations de
+
+29
+00:01:33.160 --> 00:01:34.050
+surendettement.
+
+30
+00:01:34.060 --> 00:01:35.350
+Ensuite, qui l’alimente ?
+
+31
+00:01:35.360 --> 00:01:37.970
+Eh bien ce sont les établissements de
+crédit qui vont déclarer les incidents,
+
+32
+00:01:37.980 --> 00:01:41.450
+tandis que la Banque de France inscrit
+elle-même les dossiers de surendettement.
+
+33
+00:01:41.580 --> 00:01:43.970
+Enfin, niveau consultation,
+la règle est stricte.
+
+34
+00:01:43.980 --> 00:01:46.650
+Elle est absolument obligatoire
+avant d’accorder le moindre crédit,
+
+35
+00:01:46.660 --> 00:01:49.770
+mais aussi avant chaque reconduction
+annuelle d’un crédit renouvelable.
+
+36
+00:01:49.980 --> 00:01:52.830
+Concernant la durée, le
+chiffre clé, c’est 5.
+
+37
+00:01:52.920 --> 00:01:56.830
+5 ans maximum pour un incident de
+remboursement qui n’est pas régularisé.
+
+38
+00:01:56.940 --> 00:01:59.890
+Mais attention, l’élément
+fondamental à garder en tête ici,
+
+39
+00:01:59.900 --> 00:02:02.470
+c’est que dès que la dette
+est intégralement remboursée,
+
+40
+00:02:02.480 --> 00:02:04.230
+la radiation est immédiate.
+
+41
+00:02:04.240 --> 00:02:07.990
+Le créancier a d’ailleurs l’obligation
+formelle de la demander sans aucun délai.
+
+42
+00:02:08.000 --> 00:02:11.890
+Le chiffre 7, de son côté, s’applique
+aux situations de surendettement.
+
+43
+00:02:12.020 --> 00:02:15.070
+Là, l’inscription dure pendant
+tout le temps du plan mis en place,
+
+44
+00:02:15.080 --> 00:02:16.990
+sans jamais pouvoir
+excéder 7 ans au maximum.
+
+45
+00:02:17.000 --> 00:02:21.030
+La petite nuance qui a toute son
+importance, c’est lors de la transition.
+
+46
+00:02:21.300 --> 00:02:24.110
+Si un plan dépasse 5 ans et
+qu’il est respecté à la lettre,
+
+47
+00:02:24.120 --> 00:02:27.630
+sans le moindre accroc, la radiation
+intervient de manière totalement automatique
+
+48
+00:02:27.640 --> 00:02:29.050
+au bout de la cinquième année.
+
+49
+00:02:29.240 --> 00:02:30.510
+Alors là, stop.
+
+50
+00:02:30.520 --> 00:02:34.450
+Il y a une incompréhension majeure sur le
+marché qu’il est impératif de corriger.
+
+51
+00:02:34.460 --> 00:02:38.670
+Une inscription au FICP n’est absolument
+pas une interdiction légale d’obtenir un
+
+52
+00:02:38.680 --> 00:02:41.650
+crédit. La loi n’interdit
+formellement rien du tout.
+
+53
+00:02:41.660 --> 00:02:45.290
+En pratique, c’est vrai, ça va peser très
+lourdement dans l’analyse de solvabilité
+
+54
+00:02:45.300 --> 00:02:47.070
+et ça conduit bien souvent à un refus.
+
+55
+00:02:47.080 --> 00:02:50.730
+Mais d’un point de vue purement juridique,
+la décision finale reste à l’entière
+
+56
+00:02:50.740 --> 00:02:51.970
+discrétion du prêteur.
+
+57
+00:02:51.980 --> 00:02:55.350
+C’est pour ça qu’affirmer à un client
+qu’il a une interdiction de crédit légale,
+
+58
+00:02:55.360 --> 00:02:58.910
+c’est factuellement faux et ça constitue
+même un vrai défaut de conseil.
+
+59
+00:02:58.920 --> 00:03:03.270
+Troisième partie, le FCC,
+dédié aux moyens de paiement,
+
+60
+00:03:03.280 --> 00:03:04.910
+aux chèques et aux cartes.
+
+61
+00:03:04.980 --> 00:03:09.070
+Le FCC, ou fichier central des chèques,
+change complètement de périmètre.
+
+62
+00:03:09.080 --> 00:03:12.650
+On laisse les crédits de côté, il concerne
+exclusivement les moyens de paiement.
+
+63
+00:03:12.740 --> 00:03:16.750
+On y recense l’émission de chèques sans
+provision non régularisés et l’usage
+
+64
+00:03:16.760 --> 00:03:18.170
+abusif de cartes bancaires.
+
+65
+00:03:18.180 --> 00:03:20.430
+Et là, l’effet est immédiat et radical.
+
+66
+00:03:20.520 --> 00:03:22.910
+C’est ça, la véritable
+interdiction bancaire.
+
+67
+00:03:22.920 --> 00:03:25.470
+Il devient formellement
+interdit d’émettre des chèques.
+
+68
+00:03:25.480 --> 00:03:26.690
+Et ce, dans toutes les banques.
+
+69
+00:03:26.700 --> 00:03:30.150
+Avec l’obligation immédiate de
+restituer tous les chéquiers.
+
+70
+00:03:30.240 --> 00:03:34.810
+Cela dit, nuance vitale, être inscrit au
+FCC ne prive absolument personne de son
+
+71
+00:03:34.820 --> 00:03:37.910
+droit fondamental au compte bancaire,
+ni de l’accès à des moyens de paiement
+
+72
+00:03:37.920 --> 00:03:40.950
+adaptés, comme une carte à
+autorisation systématique par exemple.
+
+73
+00:03:40.960 --> 00:03:44.450
+Il faut vraiment tracer une
+ligne de démarcation absolue ici.
+
+74
+00:03:44.520 --> 00:03:48.950
+C’est simple, FICP égale crédit,
+FCC égale moyen de paiement.
+
+75
+00:03:48.960 --> 00:03:50.930
+Les deux sont parfaitement étanches.
+
+76
+00:03:51.000 --> 00:03:53.770
+Un chèque rejeté n’entraîne
+aucune inscription au FICP.
+
+77
+00:03:53.780 --> 00:03:57.650
+Et à l’inverse, un impayé sur un prêt
+ne rend personne interdit bancaire.
+
+78
+00:03:57.660 --> 00:03:59.730
+Les règles sont totalement indépendantes.
+
+79
+00:04:00.060 --> 00:04:03.090
+Juste, pour être tout à fait
+complet et éviter toute confusion,
+
+80
+00:04:03.180 --> 00:04:05.750
+mentionnons un troisième
+fichier lié aux chèques.
+
+81
+00:04:05.760 --> 00:04:09.550
+Le FNCI, le Fichier national
+des chèques irréguliers.
+
+82
+00:04:09.700 --> 00:04:13.650
+C’est un fichier très spécifique, consulté
+uniquement par les commerçants pour
+
+83
+00:04:13.660 --> 00:04:15.770
+vérifier la régularité
+d’un chèque à la caisse.
+
+84
+00:04:15.780 --> 00:04:18.610
+Il sort donc complètement du périmètre
+de l’activité quotidienne des
+
+85
+00:04:18.620 --> 00:04:19.190
+intermédiaires.
+
+86
+00:04:19.200 --> 00:04:23.690
+Quatrième partie, FIBEN, le fichier
+professionnel pour les entreprises.
+
+87
+00:04:23.700 --> 00:04:27.690
+Le fichier FIBEN s’adresse, lui,
+exclusivement aux acteurs économiques.
+
+88
+00:04:27.880 --> 00:04:32.410
+On parle des entreprises, des dirigeants,
+des associés et des entrepreneurs
+
+89
+00:04:32.420 --> 00:04:37.170
+individuels. Le cœur de ce fichier repose
+sur la fameuse cotation attribuée par la
+
+90
+00:04:37.180 --> 00:04:38.280
+Banque de France.
+
+91
+00:04:38.360 --> 00:04:41.410
+Et contrairement aux bases grand
+public, l’accès n’est pas libre ici.
+
+92
+00:04:41.420 --> 00:04:45.710
+Il nécessite une adhésion contractuelle
+et toutes les consultations s’effectuent
+
+93
+00:04:45.720 --> 00:04:47.810
+sous le sceau d’un strict
+secret professionnel.
+
+94
+00:04:48.080 --> 00:04:50.950
+Côté durée, les délais
+sont un peu plus resserrés.
+
+95
+00:04:51.020 --> 00:04:54.350
+On est sur trois ans pour la cessation
+d’activité d’un dirigeant ou d’un
+
+96
+00:04:54.360 --> 00:04:58.470
+entrepreneur individuel et quatre ans
+pour l’ensemble des autres informations
+
+97
+00:04:58.480 --> 00:05:00.370
+contenues dans la base FIBEN.
+
+98
+00:05:00.580 --> 00:05:04.990
+Attention, voici une règle de conformité
+absolue à ne jamais transgresser.
+
+99
+00:05:05.000 --> 00:05:08.930
+Il est formellement prohibé d’utiliser
+les données FIBEN pour évaluer une demande
+
+100
+00:05:08.940 --> 00:05:09.610
+de crédit personnel.
+
+101
+00:05:09.620 --> 00:05:13.130
+Même si un particulier est par ailleurs
+gérant d’une société florissante,
+
+102
+00:05:13.440 --> 00:05:16.650
+on ne consulte pas son indicateur
+dirigeant pour lui financer sa voiture
+
+103
+00:05:16.660 --> 00:05:20.270
+familiale. C’est réservé exclusivement
+aux crédits professionnels,
+
+104
+00:05:20.280 --> 00:05:21.230
+un point c’est tout.
+
+105
+00:05:21.240 --> 00:05:25.870
+Pour résumer cette architecture de
+manière limpide, le FICP gère les crédits,
+
+106
+00:05:25.960 --> 00:05:29.290
+consultation obligatoire,
+pour une durée de 5 à 7 ans.
+
+107
+00:05:29.300 --> 00:05:33.090
+Le FCC encadre les paiements,
+consultation obligatoire aussi,
+
+108
+00:05:33.100 --> 00:05:38.270
+de 2 à 5 ans. Et enfin, FIBEN cible les
+professionnels via un accès strictement
+
+109
+00:05:38.280 --> 00:05:40.730
+contractuel pour des durées de 3 à 4 ans.
+
+110
+00:05:40.740 --> 00:05:43.150
+L’architecture est
+vraiment claire et précise.
+
+111
+00:05:43.160 --> 00:05:47.650
+Une fois cette architecture bien assimilée,
+une interrogation se soulève tout
+
+112
+00:05:47.660 --> 00:05:51.030
+naturellement concernant
+l’évolution du cadre législatif.
+
+113
+00:05:51.040 --> 00:05:56.730
+Que va modifier exactement la grande
+réforme prévue pour le 20 novembre 2026 ?
+
+114
+00:05:56.740 --> 00:06:01.110
+Cinquième partie, la réforme de novembre
+2026, ce qui change concrètement.
+
+115
+00:06:01.120 --> 00:06:06.690
+Eh bien concrètement, la réforme de 2026
+ne modifie en rien la structure même des
+
+116
+00:06:06.700 --> 00:06:10.930
+fichiers. FICP, FCC et FIBEN
+demeurent exactement en l’état.
+
+117
+00:06:10.940 --> 00:06:14.217
+Étant donné que les découverts autorisés,
+les mini-crédits et les fameux paiements
+
+118
+00:06:14.227 --> 00:06:17.330
+fractionnés vont entrer de plain-pied
+dans le champ du crédit à la consommation,
+
+119
+00:06:17.340 --> 00:06:21.230
+il deviendra obligatoire de procéder à
+une évaluation de solvabilité pour toutes
+
+120
+00:06:21.240 --> 00:06:22.050
+ces opérations.
+
+121
+00:06:22.060 --> 00:06:25.170
+Nous avons maintenant décortiqué la
+mécanique pure de ces fichiers bancaires.
+
+122
+00:06:25.180 --> 00:06:28.930
+Mais il faut désormais changer de dimension
+et se confronter à la réalité chiffrée
+
+123
+00:06:28.940 --> 00:06:30.040
+de notre secteur.
+
+124
+00:06:30.240 --> 00:06:34.050
+TAEG, coût total, échéance de remboursement,
+la réglementation encadre les bases
+
+125
+00:06:34.060 --> 00:06:36.990
+de données avec une grande précision,
+certes, mais sait-on réellement calculer
+
+126
+00:06:37.000 --> 00:06:40.270
+l’impact d’un taux sur la viabilité
+concrète d’un projet de financement ?
+
+127
+00:06:40.280 --> 00:06:43.830
+C’est ce défi mathématique absolument
+indispensable qui fera l’objet de notre
+
+128
+00:06:43.840 --> 00:06:44.730
+prochaine analyse.
+
+129
+00:06:44.740 --> 00:06:45.840
+À très vite !
